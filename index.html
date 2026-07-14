@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Website</title>
+        <style>
+            body {
+                background-color: rgb(255, 255, 255);
+                font-family: times new roman, sans-serif;
+            }
+            h1 {
+                color: rgb(0, 0, 0);
+                text-align: center;
+                font-size: 50px;
+            }
+            .highlight-green {
+                color: rgb(0, 255, 0);
+                text-align: center;
+                font-size: 25px;
+            }
+            .highlight-red {
+                color: rgb(255, 0, 0);
+                text-align: center;
+                font-size: 25px;
+            }
+            .highlight-black {
+                color: rgb(0, 0, 0);
+                text-align: center;
+                font-size: 25px;
+            }
+            p {
+                color: rgb(213, 4, 255);
+                text-align: center;
+                font-size: 20px;
+            }
+            .google-link {
+                margin-right: 10px;
+            }
+            .email-link {
+                margin-right: 10px;
+            }
+            .website-link {
+                margin-right: 10px;
+            }
+            .src {
+                width: 200px;
+                height: 200px;
+                display: block;
+                margin: 0 auto;
+            }
+             nav {
+            background-color: rgb(30, 30, 30);
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color:white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-size: 20px;
+        }
+        nav a:hover {
+            color: rgb(255, 255, 5);
+        }
+        </style>
+    </head>
+    <body>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <h1>MountFoji</h1>
+        <p class="highlight-green">Japan</p>
+        <p class="highlight-red">Tokyo</p>
+        <p class="highlight-black">My name is hing chang jun</p>
+        <a href="https://www.google.com" class="google-link">Visit Google</a>
+        <a href="mailto:baxaxe4066@dysonc.com" class="email-link">Email</a>
+        <a href="https://www.mywebsite.com" target="_blank" class="website-link">Visit my website</a>
+        <a href="about.html" class="website-link">About আমার সম্পর্কে</a>
+        <ul>
+            <li>learning HTML</li>
+            <li>learning CSS</li>
+            <li>learning JavaScript</li>
+        </ul>
+        <img src="images.jpg" alt="পাহাড়ের ছবি" class="src">
+        <button onclick="sayHello()">Say Hello</button>
+        <script>
+            function sayHello() {
+                alert("Hello, welcome to my website!");
+            }
+        </script>
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button onclick="greetUser()">Greet Me</button>
+        <script>
+            function greetUser() {
+                var name = document.getElementById("nameInput").value;
+                alert("Hello, " + name + "! Welcome to my website!");
+            }
+        </script>
+    </body>
+</html>
